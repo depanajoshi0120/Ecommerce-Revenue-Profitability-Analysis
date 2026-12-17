@@ -135,6 +135,6 @@ Recommendations should be validated using additional business information before
 
 ## Author
 
-Dipana Joshi
+Depana Joshi
 
 Data Analytics | SQL | Power BI | Management and Data Science
